@@ -1,0 +1,162 @@
+/* Layout */
+.homepage-container {
+  display: flex;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background-color: #2c3e50;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.sidebar-logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.sidebar-nav{
+ margin-left: auto !important;   
+}
+
+.sidebar-nav a {
+  color: white;
+  text-decoration: none;
+  margin: 10px 30px;
+  font-size: 1rem;
+  transition: color 0.3s;
+}
+
+.sidebar-nav a:hover {
+  color: #1abc9c;
+}
+
+/* Main Content */
+.main-content {
+  flex: 1;
+  background-color: #f8f9fa;
+  /* padding: 20px; */
+}
+
+/* Header */
+.navbar {
+  background-color: #34495e;
+  color: white;
+  display: flex;
+  padding: 25px 20px;
+  font-size: 1.2rem;
+}
+.navbar .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+
+
+/* Hero Section */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5px;
+  min-height: 1vh;
+  background-color: white;
+  font-family: 'Segoe UI', sans-serif;
+  gap: 40px;
+}
+
+.hero-left {
+  flex: 1;
+}
+
+.hero-content h1 {
+  font-size: 40px;
+  color: #1e2b4c;
+  font-weight: bold;
+}
+
+/* .hero-content .dot {
+  color: #bbb;
+} */
+
+.hero-content p {
+  margin-top: 10px;
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 1px;
+  line-height: 1.6;
+}
+
+.cta-button {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 12px 24px;
+  background-color: #203c6d;
+  color: white;
+  text-decoration: none;
+  border-radius: 22px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+  background-color: #20804d;
+}
+
+.hero-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-right img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+/* Info Section */
+.info {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.info-grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.info-card {
+  background-color: white;
+  border-radius: 27px;
+  padding: 10px;
+  width: 280px;
+  box-shadow: 0 5px 7px rgba(0,0,0,0.1);
+  .info-icon {
+    width: 400px;
+    height: 90px;
+    object-fit: contain;
+    margin-bottom: 13px;
+  }
+  .info-card {
+    text-align: center;   /* weka vitu katikati */
+  }
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  color: #7f8c8d;
+}

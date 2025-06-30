@@ -1,0 +1,54 @@
+.navbar {
+    background-color: white;
+    border-bottom: 1px solid #ccc;
+    padding: 10px 20px;
+    position: relative;
+    z-index: 1000;
+  }
+  
+  .navbar-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #1f2937;
+  }
+  
+  .hamburger {
+    font-size: 26px;
+    cursor: pointer;
+    display: block;
+  }
+  
+  .nav-links {
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    background-color: white;
+    border: 1px solid #ddd;
+    padding: 10px;
+    list-style: none;
+    display: none;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .nav-links.open {
+    display: flex;
+  }
+  
+  .nav-links li a {
+    text-decoration: none;
+    color: #1f2937;
+    font-weight: 500;
+    transition: color 0.3s;
+  }
+  
+  .nav-links li a:hover {
+    color: #2563eb;
+  }
+  
