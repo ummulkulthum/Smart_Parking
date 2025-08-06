@@ -1200,6 +1200,76 @@ button:focus {
   outline-offset: 2px;
 }
 
+/* Error Boundary Styles */
+.error-boundary {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  padding: 2rem;
+  background: var(--white);
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  border: 1px solid var(--danger-color);
+  margin: 2rem;
+}
+
+.error-boundary h2 {
+  color: var(--danger-color);
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.error-boundary p {
+  color: var(--gray-600);
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.error-boundary button {
+  background: var(--primary-color);
+  color: var(--white);
+  border: none;
+  padding: 0.75rem 2rem;
+  border-radius: var(--border-radius);
+  font-weight: 500;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.error-boundary button:hover {
+  background: var(--primary-dark);
+}
+
+/* Loading States */
+.loading-analytics,
+.chart-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 200px;
+  color: var(--gray-500);
+  font-style: italic;
+}
+
+.chart-loading {
+  background: var(--gray-50);
+  border-radius: var(--border-radius);
+}
+
+/* React Suspense Fallback */
+.suspense-fallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 300px;
+  background: var(--gray-50);
+  border-radius: var(--border-radius);
+  color: var(--gray-500);
+}
+
 /* Print Styles */
 @media print {
   .sidebar,
